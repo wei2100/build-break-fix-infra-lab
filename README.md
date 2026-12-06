@@ -2,6 +2,7 @@
 
 A compact three-tier network-isolated enterprise lab on VirtualBox designed for Blue Team infrastructure hardening and Red Team adversary simulation.
 
+3-Tier Segmented Architecture
 • External Attacker (WAN): Kali Linux (192.168.68.3) simulating external threat actors.
 • Tier 1 (Edge Gateway): blue-gw Nginx Reverse Proxy bridging WAN to DMZ (10.10.10.10).
 • Tier 2 (Web App): blue-web Python Flask Portal bridging DMZ to Backend (10.20.20.20).
